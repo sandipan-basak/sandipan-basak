@@ -9,7 +9,7 @@ AI and platform engineer in Bengaluru. I run AI agents on real work, measure wha
 - **Platform:** Kubernetes, Postgres, a self-hosted model gateway with tracing and spend limits, a GPU document-parsing service, CI, and monitoring with Prometheus, Grafana and Loki.
 - **Coding agents:** I direct AI coding agents that write much of my code, run several in parallel, and check what they ship in production. I answer for the result.
 
-**Before:** Autonomize AI; Quizizz (now Wayground), front-end, back-end, then full-stack work; VMware, debugging vSphere (vCenter and ESXi) installs and upgrades; a deep learning internship at Eximius Design.
+**Before:** Autonomize AI; Quizizz (now Wayground), front-end, back-end, then full-stack work; VMware, Member of Technical Staff, building scripts and tools for vSphere (vCenter and ESXi) installs and upgrades; a deep learning internship at Eximius Design.
 
 **Open source:** [a locale fix](https://github.com/ing-bank/lion/pull/619) merged into ing-bank/lion, March 2020.
 
